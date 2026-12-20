@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0E1015"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="#151924" stroke="#262D42" stroke-width="6"/>
+  <!-- Top row tiles (L-shape Amber + Cobalt) -->
+  <rect x="96" y="96" width="96" height="96" rx="22" fill="#E6923D"/>
+  <rect x="110" y="108" width="68" height="26" rx="12" fill="#FFD28E" opacity="0.45"/>
+  <rect x="208" y="96" width="96" height="96" rx="22" fill="#F0B44C"/>
+  <rect x="222" y="108" width="68" height="26" rx="12" fill="#FFE6A8" opacity="0.45"/>
+  <rect x="320" y="96" width="96" height="96" rx="22" fill="#4D86DB"/>
+  <rect x="334" y="108" width="68" height="26" rx="12" fill="#A6C8FF" opacity="0.4"/>
+  <!-- Middle row -->
+  <rect x="96" y="208" width="96" height="96" rx="22" fill="#E6923D"/>
+  <rect x="110" y="220" width="68" height="26" rx="12" fill="#FFD28E" opacity="0.4"/>
+  <rect x="208" y="208" width="96" height="96" rx="22" fill="#2A9D8F"/>
+  <rect x="222" y="220" width="68" height="26" rx="12" fill="#8FE3D8" opacity="0.4"/>
+  <rect x="320" y="208" width="96" height="96" rx="22" fill="#4D86DB"/>
+  <rect x="334" y="220" width="68" height="26" rx="12" fill="#A6C8FF" opacity="0.4"/>
+  <!-- Bottom row -->
+  <rect x="96" y="320" width="96" height="96" rx="22" fill="#D96B5E"/>
+  <rect x="110" y="332" width="68" height="26" rx="12" fill="#FFB8AE" opacity="0.4"/>
+  <rect x="208" y="320" width="96" height="96" rx="22" fill="#2A9D8F"/>
+  <rect x="222" y="332" width="68" height="26" rx="12" fill="#8FE3D8" opacity="0.4"/>
+  <rect x="320" y="320" width="96" height="96" rx="22" fill="#2A9D8F"/>
+  <rect x="334" y="332" width="68" height="26" rx="12" fill="#8FE3D8" opacity="0.4"/>
+</svg>

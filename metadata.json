@@ -1,0 +1,6 @@
+{
+  "name": "KaroBlok",
+  "description": "10x10 karanlık temalı blok yerleştirme bulmaca oyunu. Yüksek skor tablosu, ses efektleri, tüm tahtayı temizleme bonusu ve mobil uygulama desteği.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
